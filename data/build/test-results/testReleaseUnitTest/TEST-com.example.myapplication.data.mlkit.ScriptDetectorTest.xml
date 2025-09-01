@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.data.mlkit.ScriptDetectorTest" tests="18" skipped="0" failures="0" errors="0" timestamp="2025-09-01T17:18:07" hostname="Saurabhs-MacBook-Pro-2.local" time="0.173">
+  <properties/>
+  <testcase name="getScriptDistribution returns correct distribution for mixed text" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.076"/>
+  <testcase name="validateScript returns true for valid script with high confidence" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.026"/>
+  <testcase name="getScriptConfidence returns correct confidence for Hindi text" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.0"/>
+  <testcase name="detectScriptType correctly identifies Hindi text" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.001"/>
+  <testcase name="confidence calculation handles edge cases correctly" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.0"/>
+  <testcase name="validateScript returns false for wrong script" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.001"/>
+  <testcase name="detectScriptType correctly identifies English text" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.002"/>
+  <testcase name="hasMixedScripts returns false for single script text" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.001"/>
+  <testcase name="getScriptDistribution returns empty map for empty text" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.002"/>
+  <testcase name="validateScript returns false for low confidence" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.0"/>
+  <testcase name="hasMixedScripts returns true for mixed script text" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.003"/>
+  <testcase name="hasMixedScripts returns false for short text" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.001"/>
+  <testcase name="script detection handles edge cases correctly" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.028"/>
+  <testcase name="detectScriptType returns UNKNOWN for numbers and symbols only" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.005"/>
+  <testcase name="detectScriptType returns UNKNOWN for empty text" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.004"/>
+  <testcase name="detectScriptType correctly identifies Urdu text" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.003"/>
+  <testcase name="getScriptConfidence returns correct confidence for English text" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.0"/>
+  <testcase name="getScriptConfidence returns correct confidence for Urdu text" classname="com.example.myapplication.data.mlkit.ScriptDetectorTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.myapplication.domain.usecase.textrecognition.RecognizeTextUseCaseTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2025-09-01T17:18:36" hostname="Saurabhs-MacBook-Pro-2.local" time="0.123">
+  <properties/>
+  <testcase name="recognizeText handles unknown script gracefully" classname="com.example.myapplication.domain.usecase.textrecognition.RecognizeTextUseCaseTest" time="0.088"/>
+  <testcase name="recognizeText returns processing state then success" classname="com.example.myapplication.domain.usecase.textrecognition.RecognizeTextUseCaseTest" time="0.008"/>
+  <testcase name="downloadModel returns success flow" classname="com.example.myapplication.domain.usecase.textrecognition.RecognizeTextUseCaseTest" time="0.009"/>
+  <testcase name="recognizeText handles Urdu script correctly" classname="com.example.myapplication.domain.usecase.textrecognition.RecognizeTextUseCaseTest" time="0.009"/>
+  <testcase name="recognizeTextFromUri returns success for valid URI" classname="com.example.myapplication.domain.usecase.textrecognition.RecognizeTextUseCaseTest" time="0.003"/>
+  <testcase name="isModelDownloaded returns true when model is available" classname="com.example.myapplication.domain.usecase.textrecognition.RecognizeTextUseCaseTest" time="0.002"/>
+  <testcase name="recognizeText returns error state on failure" classname="com.example.myapplication.domain.usecase.textrecognition.RecognizeTextUseCaseTest" time="0.004"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

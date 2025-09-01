@@ -1,0 +1,34 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.example.myapplication.domain-mergeReleaseResources-10:/values-si/values-si.xml",
+            "map": [
+                {
+                    "source": "/Users/saurabhseth/.gradle/caches/8.11.1/transforms/d2f33d002cf528a1105997347fb009b3/transformed/core-1.8.0/res/values-si/values-si.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "100",
+                        "endOffsets": "151"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "com.example.myapplication.domain-release-12:/values-si/values-si.xml",
+            "map": [
+                {
+                    "source": "/Users/saurabhseth/.gradle/caches/8.11.1/transforms/d2f33d002cf528a1105997347fb009b3/transformed/core-1.8.0/res/values-si/values-si.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "100",
+                        "endOffsets": "151"
+                    }
+                }
+            ]
+        }
+    ]
+}
